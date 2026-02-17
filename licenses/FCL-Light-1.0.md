@@ -1,0 +1,142 @@
+# Fair Community License - Light (FCL-Light) v1.0
+
+Copyright (c) [YEAR] [AUTHOR_NAME]
+All rights reserved.
+
+---
+
+## 1. Preamble (Summary)
+
+⚠️ **This summary is provided for convenience only.**  
+The Legal Text below prevails in case of conflict.
+
+This software is licensed under the **Fair Community License - Light (FCL-Light)**.
+
+It is free for personal, educational, and commercial use, including internal business operations and integration into commercial products.
+
+However, offering the Software as a hosted or managed service, or monetizing it as a standalone product, requires a separate Commercial License.
+
+This License is designed to maximize adoption while protecting the Software from being monetized as a competing service.
+
+---
+
+### ✅ You MAY
+
+- Use this Software for personal, educational, research, or commercial purposes.
+- Use this Software for internal business operations.
+- Modify the Software and create derivative works.
+- Embed or integrate the Software into commercial products.
+- Distribute the Software, including as part of a larger commercial product, provided the Software is not distributed as a standalone commercial product.
+
+---
+
+### ❌ You MAY NOT (without a Commercial License)
+
+- Offer the Software, directly or indirectly, or functionality substantially equivalent to or competing with it, as a Hosted Service.
+- Sell, license, sublicense, lease, rent, or otherwise distribute the Software as a Standalone Commercial Product.
+- Initiate patent litigation alleging that the Software infringes your patents (see Section 4.2).
+
+---
+
+## 2. Definitions
+
+- **"Software"** means the source code, object code, and documentation covered by this License.
+
+- **"You"** means the individual or legal entity exercising rights under this License.
+
+- **"Licensor"** means the copyright holder(s) of the Software.
+
+- **"Hosted Service"** means providing the Software, directly or indirectly, or functionality substantially equivalent to or competing with the Software, to third parties over a network (including but not limited to SaaS, PaaS, IaaS, APIs, or managed services).
+
+- **"Standalone Commercial Product"** means distributing the Software (or a substantial portion of it), whether modified or unmodified, as a primary product or revenue-generating offering, rather than as a minor or embedded component of a larger product.
+
+- **"Contribution"** means any work of authorship intentionally submitted for inclusion in the Software.
+
+- **"Contributor"** means any individual or legal entity that submits a Contribution.
+
+---
+
+## 3. Grant of License
+
+### 3.1 Copyright Grant
+
+Permission is hereby granted, free of charge, to You to use, copy, modify, merge, publish, and distribute the Software, subject to the terms and restrictions of this License.
+
+### 3.2 Patent Grant
+
+Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as provided in Section 4.2) patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer the Software.
+
+---
+
+## 4. Restrictions & Termination
+
+Without a separate Commercial License from the Licensor, You may NOT:
+
+1. Offer the Software, directly or indirectly, as a Hosted Service.
+2. Distribute the Software as a Standalone Commercial Product.
+3. Remove or alter any copyright, trademark, or attribution notices.
+
+---
+
+### 4.2 Patent Retaliation
+
+If You institute patent litigation against any entity alleging that the Software or a Contribution incorporated within the Software constitutes direct or contributory patent infringement, then all patent licenses granted to You under this License shall terminate as of the date such litigation is filed.
+
+---
+
+### 4.3 Termination for Breach
+
+Any material violation of this License shall automatically terminate the rights granted herein, unless such violation is cured within thirty (30) days after written notice from the Licensor.
+
+Upon termination, You must cease all use and distribution of the Software.
+
+---
+
+## 5. Redistribution
+
+Redistribution of the Software in source or binary form is permitted, provided that:
+
+1. This License and the copyright notice are included in all copies or substantial portions of the Software.
+2. The redistribution does not violate Section 4.
+
+---
+
+## 6. Contributions
+
+By submitting a Contribution to the Software, You agree that:
+
+1. You retain ownership of Your Contribution.
+2. You grant the Licensor a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable license to use, modify, redistribute, and relicense Your Contribution under any terms, including commercial terms.
+3. Accepted Contributions may be incorporated into commercial licensing models.
+
+---
+
+## 7. Commercial Licensing
+
+If Your use case involves offering the Software as a Hosted Service or distributing it as a Standalone Commercial Product, You must obtain a separate Commercial License agreement with the Licensor.
+
+**Contact:** [INSERT_CONTACT_EMAIL_HERE]
+
+---
+
+## 8. No Trademark License
+
+This License does not grant permission to use the trade names, trademarks, service marks, or product names of the Licensor or Contributors, except as required for reasonable and customary use in describing the origin of the Software.
+
+---
+
+## 9. Severability
+
+If any provision of this License is held to be unenforceable or invalid, the remaining provisions shall remain in full force and effect.
+
+---
+
+## 10. Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+---
+
+## 11. Limitation of Liability
+
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
