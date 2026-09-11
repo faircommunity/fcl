@@ -16,7 +16,7 @@ The first step in compliance is determining which FCL variant applies to the sof
 - **FCL-Open:** Fully permissive; aligns with open-source principles.
 - **FCL-Evolution:** Time-based; transitions from Standard to Open.
 
-**Always review the exact license file included in the repository and confirm the version (e.g., v1.0).**
+**Always review the exact license file included in the repository and confirm the version (e.g., v1.0 or v1.1) — the two are not identical and compliance analysis should cite the correct one.**
 
 ---
 
@@ -96,6 +96,8 @@ You are likely triggering **Primary Asset** restrictions if the software:
 - Provides the core functional logic or value proposition of your product.
 - Is marketed as the main engine or principal feature.
 - Cannot be removed without fundamentally impairing the product's primary functionality.
+
+As of FCL-Standard v1.1, the license text itself includes non-exhaustive illustrative examples to aid this determination: rebranding the Software's core engine as your product's main value proposition is a Primary Asset use; using the Software as one internal library among several (e.g., logging, UI components, data parsing) inside a product whose core value is unrelated to the Software is not. The test turns on whether the Software's functionality is the product's reason for existing — not on how much of the codebase it represents.
 
 ---
 

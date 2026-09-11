@@ -28,6 +28,7 @@ Each FCL variant serves a different strategic purpose. Choose the one that best 
    * **`[YEAR]`**: The current year or range of years.
    * **`[AUTHOR_NAME]`**: Your name or your organization's legal name.
    * **`[CONTACT_EMAIL]`**: An email address for commercial licensing inquiries.
+   * **`[JURISDICTION]`** *(optional, added in v1.1)*: If you want your license to state a governing law, complete the "Governing Law" section near the end of the license text (e.g., "the laws of the State of Delaware, USA"). If you leave it blank, the License simply does not select a governing law or venue — this is consistent with FCI's jurisdiction-neutral stance and is not required.
 
 Example of the header:
 
@@ -45,7 +46,7 @@ For Standard, Strict, or Light:
 ```text
 ## License
 
-This project is licensed under the Fair Community License – Standard (FCL-Standard) v1.0.
+This project is licensed under the Fair Community License – Standard (FCL-Standard) v1.1.
 See the [LICENSE](./LICENSE) file for details.
 ```
 
@@ -54,9 +55,11 @@ For Evolution:
 ```text
 ## License
 
-This project is licensed under **FCL-Evolution v1.0**.
+This project is licensed under **FCL-Evolution v1.1**.
 This version automatically converts to **FCL-Open** four (4) years after its Initial Public Release Date.
 ```
+
+> v1.1 is the current recommended version for every variant (see [VERSION_HISTORY.md](./VERSION_HISTORY.md) for what changed). Projects that already adopted a v1.0 variant are unaffected — per FCI's non-retroactivity commitment, v1.0 remains valid and archived, and upgrading is always voluntary.
 
 ---
 

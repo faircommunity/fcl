@@ -73,7 +73,21 @@ FCL aims to provide a **structured and versioned framework** for source-availabl
 
 ---
 
-## 5. Is FCL Open Source?
+## 5. FCL vs PolyForm / Functional Source License (FSL)
+
+| Feature | PolyForm Shield/Noncommercial/Internal | Functional Source License (FSL) | FCL Family |
+| :--- | :--- | :--- | :--- |
+| **Multiple variants for different needs** | ✅ Yes (a license per use case) | ❌ No (one license) | ✅ Yes (Strict/Standard/Light/Open/Evolution) |
+| **Time-based conversion to permissive** | ❌ No | ✅ Yes (to Apache 2.0/MIT, typically 2 years) | ✅ Yes (via FCL-Evolution, 4 years, to FCL-Open) |
+| **Patent grant** | Varies by variant | ❌ No | ✅ Yes, in every variant |
+| **Independent governance body** | ❌ No (maintained by a law firm/individual) | ❌ No (single company) | ✅ Yes (FCI, still maturing) |
+| **"Primary Asset" / competing-use style test** | PolyForm Shield uses a "competitor" test | Uses a "competing use" test | ✅ Yes (Primary Asset, Hosted Service) |
+
+PolyForm and FSL are the closest prior art to the FCL family: both are modular or time-based source-available templates maintained independently of any single vendor's commercial interest, in the same spirit FCI aims for. FCL's main differentiators are (a) a wider spectrum of variants under one consistent framework, (b) a patent grant included in every variant, and (c) a dedicated stewardship body (FCI) with public governance documents — though FCI's governance is, as of 2026, still in its founding phase, while PolyForm and FSL have longer track records of real-world adoption.
+
+---
+
+## 6. Is FCL Open Source?
 
 - **FCL-Open:** A permissive license designed to align with the Open Source Definition (OSD).  
   Formal OSI approval has not yet been obtained.
@@ -92,7 +106,7 @@ Instead, it distinguishes clearly between:
 
 ---
 
-## 6. Final Consideration
+## 7. Final Consideration
 
 Choosing a license is an **architectural decision**, not an ideological one.
 
